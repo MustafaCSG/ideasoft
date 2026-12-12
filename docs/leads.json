@@ -21579,5 +21579,20 @@
     "design_status": "AKTIF / TASARLANMIS",
     "tags": "kayseri",
     "scraped_at": "2026-12-09 14:56:23"
+  },
+  {
+    "domain": "homerbooks.com",
+    "company_name": "Homer Kitabevi",
+    "authorized_person": "",
+    "phone": "02961999999, 03799349944, 03673847425, 04902505322, 08693043171, 08680525970, 03050000000",
+    "email": "",
+    "address": "",
+    "url": "https://homerbooks.com",
+    "call_status": "YENI",
+    "crm_status": "YENI",
+    "notes": "",
+    "design_status": "AKTIF / TASARLANMIS",
+    "tags": "",
+    "scraped_at": "2026-12-12 17:04:20"
   }
 ]
