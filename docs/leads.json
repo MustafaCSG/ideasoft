@@ -21594,5 +21594,35 @@
     "design_status": "AKTIF / TASARLANMIS",
     "tags": "",
     "scraped_at": "2026-12-12 17:04:20"
+  },
+  {
+    "domain": "pliset.com.tr",
+    "company_name": "Pliset",
+    "authorized_person": "OĞUZCAN BOLAT",
+    "phone": "05326899505, 02164999891, 02696809929, 04463000000, 05600000000, 04233638964",
+    "email": "plisetsinekliksistemleri@gmail.com",
+    "address": "",
+    "url": "https://pliset.com.tr",
+    "call_status": "YENI",
+    "crm_status": "YENI",
+    "notes": "",
+    "design_status": "AKTIF / TASARLANMIS",
+    "tags": "",
+    "scraped_at": "2026-12-14 17:16:28"
+  },
+  {
+    "domain": "vacosmetic.com.tr",
+    "company_name": "Vhp Bitkisel Ürünler",
+    "authorized_person": "Enes Akbulut E",
+    "phone": "08505540067, 03313206102, 03813734663, 02026112310, 05445570067, 04598293004, 02001964130, 02304999999",
+    "email": "bilgi@vhp.com.tr",
+    "address": "e geçebilirsiniz: Unvanı: AK TİCARET - VAHAB AKBULUT Merkez Adresi: Belenyeni, Belen 1 No'lu Sanayi Caddesi A Blok Sk",
+    "url": "https://vacosmetic.com.tr",
+    "call_status": "YENI",
+    "crm_status": "YENI",
+    "notes": "",
+    "design_status": "AKTIF / TASARLANMIS",
+    "tags": "",
+    "scraped_at": "2026-12-14 17:16:28"
   }
 ]
